@@ -3,7 +3,6 @@ on:
   schedule:
     - cron: '0 1 * * *'  # UTC 1点 = 北京时间9点
   workflow_dispatch:     # 保留手动触发开关
-
 jobs:
   send-message:
     runs-on: ubuntu-latest
@@ -13,20 +12,16 @@ jobs:
         uses: actions/checkout@v4
         with:
           persist-credentials: false  # 解决Git认证问题
-
       - name: 配置Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.10'
-
       - name: 设置系统时区为上海
         run: sudo timedatectl set-timezone Asia/Shanghai
-
       - name: 安装依赖
         run: |
           python -m pip install --upgrade pip
           pip install requests lunardate pytz
-
       - name: 执行消息推送
         env:
           WECHAT_APPID: ${{ secrets.WECHAT_APPID }}
