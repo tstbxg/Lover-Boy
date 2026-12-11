@@ -33,7 +33,7 @@ CONFIG = {
     "LOVE_START_DATE": datetime.date(2021, 12, 12),
     "LOVE_ANNIVERSARY_DATE": datetime.date(2021, 12, 12),
     "GIRL_LUNAR_BIRTH": (2002, 3, 9),                # 女友农历生日(年,月,日)
-    "MY_LUNAR_BIRTH": (2003, 3, 13),                  # 自己农历生日(年,月,日)
+    "MY_LUNAR_BIRTH": (2003, 4, 14),                  # 自己农历生日(年,月,日)
     
     # 星座配置（可选）
     "GIRL_CONSTELLATION": "金牛座",  # 女友星座
